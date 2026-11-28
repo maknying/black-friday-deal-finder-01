@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday &amp; Cyber Monday Deal Finder 2026</title>
+<meta name="description" content="32 real, price-checked Black Friday and Cyber Monday 2026 deals from Amazon, Best Buy, Walmart, Target and B&H Photo — each with an honest verdict on whether it is really a bargain.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <p class="dateline">Black Friday 27 Nov &ndash; Cyber Monday 30 Nov 2026</p>
+    <h1>DealHound</h1>
+    <p class="intro">Hunting the real bargains. Every price on this page was checked at the
+    store or in a published deals roundup on 27&ndash;28 Nov 2026, and every deal
+    carries an honest verdict — new low, strong price, or routine sale.</p>
+    <ul class="stat-tiles">
+      <li><span class="stat-name">Deals checked</span><span class="stat-value" id="stat-total">&ndash;</span></li>
+      <li><span class="stat-name">Deepest cut</span><span class="stat-value" id="stat-deep">&ndash;</span></li>
+      <li><span class="stat-name">Total savings</span><span class="stat-value" id="stat-save">&ndash;</span></li>
+      <li><span class="stat-name">New lows</span><span class="stat-value" id="stat-new">&ndash;</span></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="finder-bar" aria-label="Find a deal">
+    <label class="field field-search">
+      <span class="field-name">Search</span>
+      <input id="search-box" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;TV&rdquo;, &ldquo;Dyson&rdquo;&hellip;" autocomplete="off">
+    </label>
+    <label class="field">
+      <span class="field-name">Category</span>
+      <select id="filter-cat"></select>
+    </label>
+    <label class="field">
+      <span class="field-name">Store</span>
+      <select id="filter-store"></select>
+    </label>
+    <label class="field">
+      <span class="field-name">Discount</span>
+      <select id="filter-off">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="field">
+      <span class="field-name">Sort by</span>
+      <select id="filter-sort">
+        <option value="pct">Biggest discount</option>
+        <option value="save">Biggest saving ($)</option>
+        <option value="price">Lowest price</option>
+        <option value="name">Name A&ndash;Z</option>
+      </select>
+    </label>
+    <label class="field field-toggle">
+      <input id="only-lows" type="checkbox"> New lows only
+    </label>
+    <button class="reset-btn" id="reset-filters" type="button">Clear filters</button>
+  </section>
+
+  <p class="result-summary" id="result-summary" aria-live="polite"></p>
+
+  <aside class="spotlight" id="spotlight" aria-label="Best deal right now"></aside>
+
+  <section class="deal-grid" id="deal-grid" aria-label="Deals"></section>
+  <noscript><p class="no-results">This deal finder needs JavaScript to filter and sort its deals. The deal list itself lives in data.js.</p></noscript>
+
+  <section class="how-we-check">
+    <h2>How a deal earns its verdict</h2>
+    <ol>
+      <li><strong>Found, not invented.</strong> Each deal comes from a published Black
+      Friday roundup (The Shortcut, TradingView / Benzinga, Bob Vila, PEOPLE) or from
+      the store's own product page, read on 27&ndash;28 Nov 2026.</li>
+      <li><strong>Maths checked.</strong> The discount shown is worked out from the sale
+      price and the usual price — it is never typed in by hand.</li>
+      <li><strong>Verdict given.</strong> <span class="verdict-chip verdict-new-low">New low</span>
+      means a source calls it the lowest price yet. <span class="verdict-chip verdict-strong">Strong price</span>
+      means 30% or more off and below the usual street price.
+      <span class="verdict-chip verdict-routine">Routine sale</span> means a real cut, but a
+      small one you will likely see again.</li>
+      <li><strong>Catch shown.</strong> Where the &ldquo;was&rdquo; price is a store's
+      comparable value or list price rather than a recent selling price, the card says so.</li>
+    </ol>
+    <p class="smallprint">Prices move fast during Black Friday week — always confirm the
+    price on the store page before you buy. DealHound is not affiliated with any store
+    named here; store names are used only to say where a deal was found. Sale end dates
+    are as announced by each store's sale.</p>
+  </section>
+</main>
+
+<footer>
+  <p>DealHound &middot; Black Friday &amp; Cyber Monday 2026 &middot; 32 deals, checked 27&ndash;28 Nov 2026 &middot; Built as an entry for make.fun&rsquo;s Black Friday deal finder bounty.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
